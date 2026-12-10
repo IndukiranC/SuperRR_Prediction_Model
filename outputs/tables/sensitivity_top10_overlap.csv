@@ -1,0 +1,10 @@
+variant,pressure_deliveries,batters_top10_overlap,bowlers_top10_overlap
+LI>=1.25 (looser),18460,7,10
+LI>=2.0 (stricter),9750,3,8
+last 8 overs only,11355,9,9
+last 12 overs,16926,8,9
+rule-based (no WP model),21732,7,9
+innings-balanced leverage,14715,9,10
+zero pressure-lift (CV optimum),14371,10,10
+IPL data only (looser eligibility),7161,7,6
+T20I data only (looser eligibility),7210,3,4
